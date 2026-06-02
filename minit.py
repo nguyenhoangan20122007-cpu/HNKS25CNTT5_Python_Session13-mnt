@@ -29,9 +29,7 @@ Nhập lựa chọn (1-5): """)
     if not choice.isdigit():
         print("Lựa chọn không hợp lệ!")
         continue
-
     choice = int(choice)
-
     if choice == 1:
 
         while True:
@@ -61,7 +59,6 @@ Nhập lựa chọn (1-5): """)
         staff_list.append(new_staff)
 
         print(f"Thêm nhân viên thành công! ID: {next_id}")
-
         next_id += 1
     elif choice == 2:
         if len(staff_list) == 0:
@@ -79,11 +76,8 @@ Nhập lựa chọn (1-5): """)
         if not find_id.isdigit():
             print("ID phải là số!")
             continue
-
         find_id = int(find_id)
-
         found = False
-
         for staff in staff_list:
             if staff['id'] == find_id:
                 print(staff)
@@ -93,9 +87,7 @@ Nhập lựa chọn (1-5): """)
         if not found:
             print(f"Không tìm thấy nhân viên có ID {find_id}!")
     elif choice == 4:
-
         delete_id = input("Nhập ID cần xóa: ")
-
         if not delete_id.isdigit():
             print("ID phải là số!")
             continue
