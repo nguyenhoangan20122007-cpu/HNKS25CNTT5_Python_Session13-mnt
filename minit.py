@@ -15,15 +15,12 @@ next_id = 103
 
 while True:
     choice = input("""
-====================================
       STAFF MANAGER
-====================================
 1. Thêm nhân viên mới
 2. Danh sách nhân viên
 3. Tìm kiếm nhân viên theo ID
 4. Xóa nhân viên
 5. Thoát chương trình
-====================================
 Nhập lựa chọn (1-5): """)
 
     if not choice.isdigit():
