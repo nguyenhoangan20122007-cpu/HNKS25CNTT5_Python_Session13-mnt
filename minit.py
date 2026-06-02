@@ -67,7 +67,7 @@ Nhập lựa chọn (1-5): """)
             print("ID    | Tên nhân viên         | Lương")
 
             for staff in staff_list:
-                print(f"{staff['id']:<5} | "f"{staff['name']:<20} | "f"{staff['salary']:.2f}")
+                print(f"{staff['id']:<5} | "f"{staff['name']:<20} | "f"{staff['salary']:<10}")
 
     elif choice == 3:
 
